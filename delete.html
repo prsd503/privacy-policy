@@ -2,27 +2,115 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Delete Account | Owl Watcher</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Account - Owl Watcher</title>
     <style>
-        body { font-family: 'Caveat', cursive; background: #fdf6e3; color: #5d4037; text-align: center; padding: 20px; }
-        .card { background: #fff; padding: 20px; border-radius: 20px; border: 2px solid #8d6e63; max-width: 400px; margin: auto; }
-        button { background: #d32f2f; color: white; border: none; padding: 15px 30px; border-radius: 10px; cursor: pointer; font-size: 1.2rem; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333333;
+            background-color: #fcfbfa;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 40px 50px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            border: 1px solid #eae6df;
+        }
+        h1 {
+            color: #1a202c;
+            font-size: 28px;
+            margin-bottom: 5px;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 15px;
+        }
+        .effective-date {
+            color: #718096;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #2d3748;
+            font-size: 20px;
+            margin-top: 30px;
+            margin-bottom: 10px;
+        }
+        p {
+            margin-bottom: 15px;
+            color: #4a5568;
+        }
+        ul {
+            margin-bottom: 20px;
+            padding-left: 20px;
+            color: #4a5568;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .disclaimer-box {
+            background-color: #fff5f5;
+            border-left: 4px solid #e53e3e;
+            padding: 15px 20px;
+            margin-bottom: 25px;
+            border-radius: 4px;
+            color: #c53030;
+        }
+        .instruction-box {
+            background-color: #f7fafc;
+            border: 1px solid #e2e8f0;
+            padding: 20px;
+            border-radius: 6px;
+            margin-top: 20px;
+        }
+        .email-link {
+            color: #3182ce;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .email-link:hover {
+            text-decoration: underline;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e2e8f0;
+            font-size: 13px;
+            color: #718096;
+            text-align: center;
+        }
     </style>
 </head>
 <body>
-    <div class="card">
-        <h2>⚠️ Delete Account</h2>
-        <p style="text-align: left;">
-            <b>Disclaimer:</b> This action will permanently close your Owl Watcher account. <br><br>
-            By submitting, you acknowledge that:
-            <ul>
-                <li>All your registry data will be removed.</li>
-                <li>We will prepare and send your full data to you via email.</li>
-                <li>Your account access will be revoked shortly after.</li>
-            </ul>
-        </p>
-        <button id="submitDeleteBtn">Submit Deletion Request</button>
+    <div class="container">
+        <h1>Account Deletion Request</h1>
+        <div class="effective-date">Owl Watcher App</div>
+
+        <div class="disclaimer-box">
+            <strong>Disclaimer:</strong> This action will permanently close your Owl Watcher account.
+        </div>
+
+        <p>By submitting a request to delete your account, you acknowledge and understand that:</p>
+        <ul>
+            <li>All your registry data will be removed.</li>
+            <li>We will prepare and send your full data to you via email.</li>
+            <li>Your account access will be revoked shortly after.</li>
+        </ul>
+
+        <h2>How to Request Account Deletion</h2>
+        <div class="instruction-box">
+            <p>To proceed with your account and data deletion, you will need to send an email from your registered admin email ID to:</p>
+            <p><strong>Email:</strong> <a class="email-link" href="mailto:mail.cnqdigital@gmail.com?subject=Request%20for%20Account%20Deletion%20in%20Owl%20Watcher">mail.cnqdigital@gmail.com</a></p>
+            <p><strong>Subject:</strong> Request for Account Deletion in Owl Watcher</p>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 Owl Watcher. All rights reserved.
+        </div>
     </div>
-    <script type="module" src="delete-logic.js"></script>
 </body>
 </html>
